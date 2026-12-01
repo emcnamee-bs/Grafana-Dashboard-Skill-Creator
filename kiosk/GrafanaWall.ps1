@@ -14,6 +14,7 @@ $profDir = Join-Path $root 'profiles'
 New-Item -ItemType Directory -Force $logDir, $profDir | Out-Null
 
 Add-Type -AssemblyName System.Windows.Forms
+Add-Type -AssemblyName System.Drawing   # Get-Screens builds System.Drawing.Rectangle; PS 5.1 does not always load it with Forms
 Add-Type @'
 using System;
 using System.Runtime.InteropServices;
